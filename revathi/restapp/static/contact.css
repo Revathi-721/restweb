@@ -1,0 +1,140 @@
+.head {
+    background-color: rgba(224, 231, 223, 0.5);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 15px;
+    box-sizing: border-box;
+}
+body{
+    color: rgb(255, 255, 255);
+    background-color: #000;
+}
+.logo {
+    width: 25px;
+    height: 20px;
+    margin-right: 10px;
+}
+.e {
+    margin: 0;
+    font-size: 25px;
+    color: black;
+    animation: slideRight 2s ease;
+}
+.nav {
+    display: flex;
+    align-items: center;
+   justify-content: flex-end;
+    gap: 10px;
+}
+
+.img{
+    width: 1200;
+    height: 900;
+    border-radius: 30px;
+}
+.o {
+    padding: 8px;
+    text-decoration: none;
+    color: black;
+    white-space: nowrap;
+}
+.bot {
+    background-color: rgba(224, 231, 223, 0.5);
+    text-align: center;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    color: rgb(255, 253, 253);
+}
+.o:hover {
+    color: white;
+}
+@keyframes slideRight {
+    from {
+        transform: translateX(-100px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+.h1{
+    text-align: center;
+}
+.feedback {
+    width: 400px;
+    max-width: 90%;
+    margin: 50px auto 100px;
+    padding: 25px;
+    background-color: rgba(212, 198, 198, 0.4);
+    border-radius: 10px;
+    text-align: center;
+}
+
+.feedback h1 {
+    color: black
+}
+
+.feedback p {
+    color: black
+}
+
+.feedback form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.feedback label {
+    text-align: left;
+    font-weight: bold;
+}
+
+.feedback input,
+.feedback select,
+.feedback textarea {
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    width: 100%;
+}
+
+.feedback button {
+    padding: 12px;
+    background-color: #000000;
+    color: rgb(255, 255, 255);
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.feedback button:hover {
+    background-color: rgb(255, 255, 255);
+    color:black;
+}
+.details {
+    list-style-type: none;
+    padding: 0;
+    line-height: 2;
+    font-size: 18px;
+}
+body {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.4), rgba(0,0,0,0.4)),
+        url("food.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}

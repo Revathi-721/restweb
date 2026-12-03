@@ -1,0 +1,111 @@
+.head {
+    background-color: rgba(224, 231, 223, 0.5);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 15px;
+    box-sizing: border-box;
+}
+body{
+    color: rgb(255, 255, 255);
+    background-color: #000;
+}
+.logo {
+    width: 25px;
+    height: 20px;
+    margin-right: 10px;
+}
+.e {
+    margin: 0;
+    font-size: 25px;
+    color: rgb(255, 255, 255);
+    animation: slideRight 2s ease;
+}
+.nav {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 10px;
+}
+.o {
+    padding: 8px;
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    white-space: nowrap;
+}
+.h{
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+}
+.button {
+    padding: 5px;
+    text-decoration: none;
+    margin: 10px ;
+    display: block;
+}
+.input{
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    padding: px;
+    border: 12px solid rgb(255, 255, 255);
+}
+.bot {
+    background-color: rgba(232, 223, 223, 0.5);
+    text-align: center;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    color: rgb(255, 255, 255);
+}
+.o:hover {
+    color: rgb(0, 0, 0);
+}
+@keyframes slideRight {
+    from {
+        transform: translateX(-100px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+.h1{
+    text-align: center;
+}
+body{
+    color:white
+}
+.KI{
+    padding-left: 130px;
+}
+.PI{
+    width: 320px;
+    height: 450px;
+    border-radius: 50px;
+    display: inline-block;
+}
+.divv{
+    padding: 30px;
+    padding-top: 50px;
+    padding-right: 20px;
+    display: inline-block;
+}
+body {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.4), rgba(0,0,0,0.4)),
+        url("rest.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+

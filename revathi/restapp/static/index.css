@@ -1,0 +1,115 @@
+.head {
+    background-color: rgba(224, 231, 223, 0.5);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 15px;
+    box-sizing: border-box;
+}
+body{
+    color: rgb(255, 255, 255);
+    background-color: #000;
+}
+.logo {
+    width: 25px;
+    height: 20px;
+    margin-right: 10px;
+}
+.e {
+    margin: 0;
+    font-size: 25px;
+    color: rgb(255, 255, 255);
+    animation: slideRight 2s ease;
+}
+.nav {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 10px;
+}
+.o {
+    padding: 8px;
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    white-space: nowrap;
+}
+.bot {
+    background-color: rgba(224, 231, 223, 0.5);
+    text-align: center;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    color: rgb(255, 255, 255);
+}
+.o:hover {
+    color: rgb(0, 0, 0);
+}
+@keyframes slideRight {
+    from {
+        transform: translateX(-100px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+.h1{
+    text-align: center;
+}
+body {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.4), rgba(0,0,0,0.4)),
+        url("rest.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+.h2{
+    font-family: "BBH Bogle", sans-serif;
+    text-align: center;
+}
+.p{
+    padding-right: 10%;
+    padding-left: 10%;
+}
+.THEE {
+    width: calc(95% - 30px);
+    height: 70%;
+    min-height: 400px;
+    margin: 30px auto;
+    padding: 25px;
+    box-sizing: border-box;
+    background-color: rgba(223, 213, 213, 0.4);
+    border-radius: 30px;
+}
+.h0{
+    align-items: center;
+}
+.divv {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    width: 100%;
+    height: 100%;
+}
+.KI {
+    font-size: 30px;
+    color: rgb(255, 255, 255);
+}
+.PI {
+    width: 35%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 20px;
+}
